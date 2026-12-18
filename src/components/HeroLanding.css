@@ -83,14 +83,13 @@
   color: var(--text-primary);
 }
 
-/* Primary Warm Coral-Orange Button */
 .btn-coral {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   padding: 13px 28px;
   border-radius: 8px;
-  background-color: var(--accent-orange);
+  background-color: white;
   color: var(--accent-orange-ink);
   font-family: var(--font-sans);
   font-size: 0.9375rem;
