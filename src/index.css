@@ -1,0 +1,105 @@
+:root {
+  --bg-void: #050608;
+  --bg-elevated: #091113;
+  --bg-abyss-teal: #0b1c1f;
+  --bg-abyss-kelp: #0a1917;
+
+  --text-primary: #eef2f1;
+  --text-secondary: #8ea3a0;
+  --text-muted: #586c6a;
+
+  --sea-glass: #7db3ac;
+  --sea-glass-soft: rgba(125, 179, 172, 0.16);
+
+  --accent-orange: #e2683b;
+  --accent-orange-hover: #ee7a4f;
+  --accent-orange-active: #c85429;
+  --accent-orange-ink: #08090a;
+
+  --border-subtle: rgba(135, 182, 176, 0.12);
+  --border-medium: rgba(135, 182, 176, 0.26);
+
+  /* Preserve Space Grotesk / JetBrains Mono tokens for StudioPage while using Bricolage + Plus Jakarta Sans on homepage */
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-editorial: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-void);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+@keyframes fadeUpIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
